@@ -1,0 +1,5 @@
+# Dataset configuration for YOLO
+train: /home/oai/share/demo_project/datasets/cigarette_pack/images/train
+val: /home/oai/share/demo_project/datasets/cigarette_pack/images/val
+nc: 1
+names: ['pack']
